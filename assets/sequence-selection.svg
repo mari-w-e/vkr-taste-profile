@@ -1,0 +1,193 @@
+<svg font-family="Arial,sans-serif" font-size="14" fill="#1a314a" role="img" aria-label="UML · Формирование профиля и первичный подбор" xmlns="http://www.w3.org/2000/svg" width="1220" height="2140" viewBox="0 0 1220 2140">
+  <defs>
+    <marker id="call" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#435e7a" stroke="none" />
+    </marker>
+    <marker id="reply" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L9 5L0 10" fill="none" stroke="#435e7a" />
+    </marker>
+  </defs>
+  <rect width="1220" height="2140" fill="white" />
+  <rect x="360.0" y="16" width="500" height="18" fill="white" />
+  <text x="610.0" y="30" text-anchor="middle" font-weight="700">UML · Формирование профиля и первичный подбор</text>
+  <rect x="30" y="53" width="150" height="34" fill="#e8f1fb" stroke="#435e7a" />
+  <rect x="47.5" y="61" width="115" height="18" fill="#e8f1fb" />
+  <text x="105" y="75" text-anchor="middle" font-weight="400">Пользователь</text>
+  <polyline points="105,87 105,2127" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="275" y="53" width="150" height="34" fill="#e8f1fb" stroke="#435e7a" />
+  <rect x="292.5" y="61" width="115" height="18" fill="#e8f1fb" />
+  <text x="350" y="75" text-anchor="middle" font-weight="400">Интерфейс</text>
+  <polyline points="350,87 350,2127" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="525" y="53" width="150" height="34" fill="#e8f1fb" stroke="#435e7a" />
+  <rect x="542.5" y="61" width="115" height="18" fill="#e8f1fb" />
+  <text x="600" y="75" text-anchor="middle" font-weight="400">Сервер</text>
+  <polyline points="600,87 600,2127" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="775" y="53" width="150" height="34" fill="#e8f1fb" stroke="#435e7a" />
+  <rect x="792.5" y="61" width="115" height="18" fill="#e8f1fb" />
+  <text x="850" y="75" text-anchor="middle" font-weight="400">Локальная модель</text>
+  <polyline points="850,87 850,2127" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="1045" y="53" width="150" height="34" fill="#e8f1fb" stroke="#435e7a" />
+  <rect x="1062.5" y="61" width="115" height="18" fill="#e8f1fb" />
+  <text x="1120" y="75" text-anchor="middle" font-weight="400">Хранилище</text>
+  <polyline points="1120,87 1120,2127" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="170.0" y="107" width="115" height="18" fill="white" />
+  <text x="227.5" y="121" text-anchor="middle" font-weight="400">Открыть профиль</text>
+  <polyline points="105,128 350,128" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="375.5" y="141" width="199" height="18" fill="white" />
+  <text x="475.0" y="155" text-anchor="middle" font-weight="400">Запросить профиль и словарь</text>
+  <polyline points="350,162 600,162" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="643.0" y="180" width="202" height="18" fill="white" />
+  <text x="744.0" y="194" text-anchor="middle" font-weight="400">Проверить сессию и владельца</text>
+  <polyline points="600,196 634,196 634,209 600,209" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="20" y="245" width="1180" height="1875" fill="none" stroke="#435e7a" />
+  <rect x="28.0" y="246" width="50" height="18" fill="#e8f1fb" />
+  <text x="53" y="260" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="88.0" y="247" width="125" height="18" fill="white" />
+  <text x="150.5" y="261" text-anchor="middle" font-weight="400">[доступ разрешён]</text>
+  <rect x="760.5" y="263" width="199" height="18" fill="white" />
+  <text x="860.0" y="277" text-anchor="middle" font-weight="400">Прочитать профиль и словарь</text>
+  <polyline points="600,284 1120,284" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="701.0" y="297" width="318" height="18" fill="white" />
+  <text x="860.0" y="311" text-anchor="middle" font-weight="400">Сохранённые теги или пустой профиль, словарь</text>
+  <polyline points="1120,318 600,318" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="410.5" y="331" width="129" height="18" fill="white" />
+  <text x="475.0" y="345" text-anchor="middle" font-weight="400">Профиль и словарь</text>
+  <polyline points="600,352 350,352" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="32" y="386" width="1156" height="591" fill="none" stroke="#435e7a" />
+  <rect x="40.0" y="387" width="50" height="18" fill="#e8f1fb" />
+  <text x="65" y="401" text-anchor="middle" font-weight="700">opt</text>
+  <rect x="100.0" y="388" width="160" height="18" fill="white" />
+  <text x="180.0" y="402" text-anchor="middle" font-weight="400">[выбран ввод описания]</text>
+  <rect x="170.0" y="404" width="115" height="18" fill="white" />
+  <text x="227.5" y="418" text-anchor="middle" font-weight="400">Ввести описание</text>
+  <polyline points="105,425 350,425" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="410.5" y="438" width="129" height="18" fill="white" />
+  <text x="475.0" y="452" text-anchor="middle" font-weight="400">Передать описание</text>
+  <polyline points="350,459 600,459" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="44" y="493" width="1132" height="460" fill="none" stroke="#435e7a" />
+  <rect x="52.0" y="494" width="50" height="18" fill="#e8f1fb" />
+  <text x="77" y="508" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="112.0" y="495" width="258" height="18" fill="white" />
+  <text x="241.0" y="509" text-anchor="middle" font-weight="400">[текст пуст после удаления пробелов]</text>
+  <rect x="407.0" y="511" width="136" height="18" fill="white" />
+  <text x="475.0" y="525" text-anchor="middle" font-weight="400">Причина отклонения</text>
+  <polyline points="600,532 350,532" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="135.0" y="545" width="185" height="18" fill="white" />
+  <text x="227.5" y="559" text-anchor="middle" font-weight="400">Попросить ввести описание</text>
+  <polyline points="350,566 105,566" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <polyline points="44,609 1176,609" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="112.0" y="611" width="118" height="18" fill="white" />
+  <text x="171.0" y="625" text-anchor="middle" font-weight="400">[текст непустой]</text>
+  <rect x="618.5" y="627" width="213" height="18" fill="white" />
+  <text x="725.0" y="641" text-anchor="middle" font-weight="400">Текст и ID тегов с названиями</text>
+  <polyline points="600,648 850,648" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="629.0" y="661" width="192" height="18" fill="white" />
+  <text x="725.0" y="675" text-anchor="middle" font-weight="400">Ответ модели, если получен</text>
+  <polyline points="850,682 600,682" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="643.0" y="700" width="300" height="18" fill="white" />
+  <text x="793.0" y="714" text-anchor="middle" font-weight="400">Проверить структуру, ID, знаки и конфликты</text>
+  <polyline points="600,716 634,716 634,729 600,729" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="56" y="765" width="1108" height="164" fill="none" stroke="#435e7a" />
+  <rect x="64.0" y="766" width="50" height="18" fill="#e8f1fb" />
+  <text x="89" y="780" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="124.0" y="767" width="202" height="18" fill="white" />
+  <text x="225.0" y="781" text-anchor="middle" font-weight="400">[есть пригодные предложения]</text>
+  <rect x="382.5" y="783" width="185" height="18" fill="white" />
+  <text x="475.0" y="797" text-anchor="middle" font-weight="400">Предложения для уточнения</text>
+  <polyline points="600,804 350,804" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <polyline points="56,847 1164,847" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="124.0" y="849" width="300" height="18" fill="white" />
+  <text x="274.0" y="863" text-anchor="middle" font-weight="400">[тайм-аут, ошибка или нет пригодных тегов]</text>
+  <rect x="400.0" y="865" width="150" height="18" fill="white" />
+  <text x="475.0" y="879" text-anchor="middle" font-weight="400">Открыть ручной выбор</text>
+  <polyline points="600,886 350,886" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="32" y="992" width="1156" height="82" fill="none" stroke="#435e7a" />
+  <rect x="40.0" y="993" width="50" height="18" fill="#e8f1fb" />
+  <text x="65" y="1007" text-anchor="middle" font-weight="700">opt</text>
+  <rect x="100.0" y="994" width="342" height="18" fill="white" />
+  <text x="271.0" y="1008" text-anchor="middle" font-weight="400">[выбран ручной ввод сразу или после сбоя модели]</text>
+  <rect x="142.0" y="1010" width="171" height="18" fill="white" />
+  <text x="227.5" y="1024" text-anchor="middle" font-weight="400">Выбрать теги из словаря</text>
+  <polyline points="105,1031 350,1031" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="32" y="1089" width="1156" height="925" fill="none" stroke="#435e7a" />
+  <rect x="40.0" y="1090" width="50" height="18" fill="#e8f1fb" />
+  <text x="65" y="1104" text-anchor="middle" font-weight="700">opt</text>
+  <rect x="100.0" y="1091" width="279" height="18" fill="white" />
+  <text x="239.5" y="1105" text-anchor="middle" font-weight="400">[пользователь подтверждает набор тегов]</text>
+  <rect x="142.0" y="1107" width="171" height="18" fill="white" />
+  <text x="227.5" y="1121" text-anchor="middle" font-weight="400">Проверить и подтвердить</text>
+  <polyline points="105,1128 350,1128" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="372.0" y="1141" width="206" height="18" fill="white" />
+  <text x="475.0" y="1155" text-anchor="middle" font-weight="400">Передать подтверждённые теги</text>
+  <polyline points="350,1162 600,1162" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="643.0" y="1180" width="244" height="18" fill="white" />
+  <text x="765.0" y="1194" text-anchor="middle" font-weight="400">Проверить сессию, владельца и теги</text>
+  <polyline points="600,1196 634,1196 634,1209 600,1209" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="44" y="1245" width="1132" height="745" fill="none" stroke="#435e7a" />
+  <rect x="52.0" y="1246" width="50" height="18" fill="#e8f1fb" />
+  <text x="77" y="1260" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="112.0" y="1247" width="125" height="18" fill="white" />
+  <text x="174.5" y="1261" text-anchor="middle" font-weight="400">[запрос допустим]</text>
+  <rect x="648.5" y="1263" width="423" height="18" fill="white" />
+  <text x="860.0" y="1277" text-anchor="middle" font-weight="400">Атомарно заменить теги и собрать снимок в той же транзакции</text>
+  <polyline points="600,1284 1120,1284" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="701.0" y="1297" width="318" height="18" fill="white" />
+  <text x="860.0" y="1311" text-anchor="middle" font-weight="400">После commit → снимок; при rollback → ошибка</text>
+  <polyline points="1120,1318 600,1318" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="56" y="1352" width="1108" height="532" fill="none" stroke="#435e7a" />
+  <rect x="64.0" y="1353" width="50" height="18" fill="#e8f1fb" />
+  <text x="89" y="1367" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="124.0" y="1354" width="188" height="18" fill="white" />
+  <text x="218.0" y="1368" text-anchor="middle" font-weight="400">[транзакция зафиксирована]</text>
+  <rect x="643.0" y="1375" width="321" height="18" fill="white" />
+  <text x="803.5" y="1389" text-anchor="middle" font-weight="400">Ранжировать по снимку и подготовить пояснения</text>
+  <polyline points="600,1391 634,1391 634,1404 600,1404" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="68" y="1440" width="1084" height="338" fill="none" stroke="#435e7a" />
+  <rect x="76.0" y="1441" width="50" height="18" fill="#e8f1fb" />
+  <text x="101" y="1455" text-anchor="middle" font-weight="700">alt</text>
+  <rect x="136.0" y="1442" width="125" height="18" fill="white" />
+  <text x="198.5" y="1456" text-anchor="middle" font-weight="400">[расчёт выполнен]</text>
+  <rect x="389.5" y="1458" width="171" height="18" fill="white" />
+  <text x="475.0" y="1472" text-anchor="middle" font-weight="400">Выдача или пустой ответ</text>
+  <polyline points="600,1479 350,1479" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="159.5" y="1492" width="136" height="18" fill="white" />
+  <text x="227.5" y="1506" text-anchor="middle" font-weight="400">Показать результат</text>
+  <polyline points="350,1513 105,1513" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <polyline points="68,1556 1152,1556" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="136.0" y="1558" width="209" height="18" fill="white" />
+  <text x="240.5" y="1572" text-anchor="middle" font-weight="400">[ошибка расчёта после commit]</text>
+  <rect x="386.0" y="1574" width="178" height="18" fill="white" />
+  <text x="475.0" y="1588" text-anchor="middle" font-weight="400">Ошибка; профиль сохранён</text>
+  <polyline points="600,1595 350,1595" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <rect x="135.0" y="1608" width="185" height="18" fill="white" />
+  <text x="227.5" y="1622" text-anchor="middle" font-weight="400">Предложить повтор подбора</text>
+  <polyline points="350,1629 105,1629" fill="none" stroke="#435e7a" stroke-width="1.4" marker-end="url(#call)" />
+  <rect x="80" y="1663" width="1060" height="91" fill="none" stroke="#435e7a" />
+  <rect x="88.0" y="1664" width="50" height="18" fill="#e8f1fb" />
+  <text x="113" y="1678" text-anchor="middle" font-weight="700">opt</text>
+  <rect x="148.0" y="1665" width="223" height="18" fill="white" />
+  <text x="259.5" y="1679" text-anchor="middle" font-weight="400">[пользователь повторяет подбор]</text>
+  <rect x="87" y="1693" width="1053" height="43" fill="none" stroke="#435e7a" />
+  <rect x="87.0" y="1694" width="50" height="18" fill="#e8f1fb" />
+  <text x="112" y="1708" text-anchor="middle" font-weight="700">ref</text>
+  <rect x="412.5" y="1707" width="395" height="18" fill="white" />
+  <text x="610" y="1721" text-anchor="middle" font-weight="400">Повторный подбор (диаграмма сохранения оценки)</text>
+  <polyline points="56,1802 1164,1802" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="124.0" y="1804" width="342" height="18" fill="white" />
+  <text x="295.0" y="1818" text-anchor="middle" font-weight="400">[сохранение или сбор снимка завершились ошибкой]</text>
+  <rect x="382.5" y="1820" width="185" height="18" fill="white" />
+  <text x="475.0" y="1834" text-anchor="middle" font-weight="400">Сообщить об ошибке записи</text>
+  <polyline points="600,1841 350,1841" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <polyline points="44,1908 1176,1908" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="112.0" y="1910" width="125" height="18" fill="white" />
+  <text x="174.5" y="1924" text-anchor="middle" font-weight="400">[запрос отклонён]</text>
+  <rect x="400.0" y="1926" width="150" height="18" fill="white" />
+  <text x="475.0" y="1940" text-anchor="middle" font-weight="400">Отклонить сохранение</text>
+  <polyline points="600,1947 350,1947" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+  <polyline points="20,2038 1200,2038" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" />
+  <rect x="88.0" y="2040" width="125" height="18" fill="white" />
+  <text x="150.5" y="2054" text-anchor="middle" font-weight="400">[доступ отклонён]</text>
+  <rect x="375.5" y="2056" width="199" height="18" fill="white" />
+  <text x="475.0" y="2070" text-anchor="middle" font-weight="400">Отказать в открытии профиля</text>
+  <polyline points="600,2077 350,2077" fill="none" stroke="#435e7a" stroke-width="1.4" stroke-dasharray="7 5" marker-end="url(#reply)" />
+</svg>
