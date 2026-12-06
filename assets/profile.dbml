@@ -1,0 +1,46 @@
+Table app_user {
+  user_id bigint [pk]
+}
+Table profile {
+  user_id bigint [pk, ref: - app_user.user_id]
+}
+Table taste_tag {
+  tag_id bigint [pk]
+  label varchar [not null]
+}
+Table coffee_item {
+  coffee_id bigint [pk]
+  title varchar [not null]
+  source varchar [not null]
+  is_available boolean [not null]
+}
+Enum taste_polarity {
+  prefer
+  avoid
+}
+Table profile_preference {
+  user_id bigint [not null, ref: > profile.user_id]
+  tag_id bigint [not null, ref: > taste_tag.tag_id]
+  polarity taste_polarity [not null]
+  indexes {
+    (user_id, tag_id) [pk]
+  }
+}
+Table coffee_tag {
+  coffee_id bigint [not null, ref: > coffee_item.coffee_id]
+  tag_id bigint [not null, ref: > taste_tag.tag_id]
+  indexes {
+    (coffee_id, tag_id) [pk]
+  }
+}
+Table rating {
+  user_id bigint [not null, ref: > profile.user_id]
+  coffee_id bigint [not null, ref: > coffee_item.coffee_id]
+  value int [not null]
+  checks {
+    `value BETWEEN 1 AND 5` [name: 'rating_range']
+  }
+  indexes {
+    (user_id, coffee_id) [pk]
+  }
+}
