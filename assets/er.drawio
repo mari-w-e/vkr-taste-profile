@@ -1,0 +1,136 @@
+<mxfile>
+  <diagram name="Модель">
+    <mxGraphModel pageWidth="1220" pageHeight="670">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="ER · Вкусовой профиль, каталог и оценки" style="rounded=0;fillColor=none;strokeColor=none;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="9" width="1220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="103" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="30" y="75" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Пользователь · app_user" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="103">
+          <mxGeometry x="0" y="0" width="220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="PK user_id" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="103">
+          <mxGeometry x="0" y="34" width="220" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="105" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="30" y="270" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Профиль · profile" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="105">
+          <mxGeometry x="0" y="0" width="220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="PK, FK user_id" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="105">
+          <mxGeometry x="0" y="34" width="220" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="107" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="490" y="75" width="240" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Тег · taste_tag" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="107">
+          <mxGeometry x="0" y="0" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="PK tag_id&#xA;label" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="107">
+          <mxGeometry x="0" y="34" width="240" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="109" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="490" y="270" width="240" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="Предпочтение" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="109">
+          <mxGeometry x="0" y="0" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="PK, FK user_id&#xA;PK, FK tag_id&#xA;polarity ∈ {prefer, avoid}" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="109">
+          <mxGeometry x="0" y="34" width="240" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="111" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="945" y="75" width="240" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="Позиция кофе" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="111">
+          <mxGeometry x="0" y="0" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="PK coffee_id&#xA;title, source&#xA;is_available" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="111">
+          <mxGeometry x="0" y="34" width="240" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="113" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="945" y="270" width="240" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="Тег позиции" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="113">
+          <mxGeometry x="0" y="0" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="PK, FK coffee_id&#xA;PK, FK tag_id" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="113">
+          <mxGeometry x="0" y="34" width="240" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="115" style="group;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="490" y="474" width="240" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Оценка" style="rounded=0;fillColor=#dcecff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="115">
+          <mxGeometry x="0" y="0" width="240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="PK, FK user_id&#xA;PK, FK coffee_id&#xA;value ∈ {1, 2, 3, 4, 5}" style="rounded=0;fillColor=#fff;strokeColor=#405978;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="115">
+          <mxGeometry x="0" y="34" width="240" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="17" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToOne;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="140" y="145" as="sourcePoint" />
+            <mxPoint x="140" y="270" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.472222;exitPerimeter=0;entryX=0;entryY=0.193182;entryPerimeter=0;" edge="1" parent="1" source="6" target="10">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="250" y="321" as="sourcePoint" />
+            <mxPoint x="490" y="321" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="610" y="171" as="sourcePoint" />
+            <mxPoint x="610" y="270" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="12" target="13">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="1065" y="197" as="sourcePoint" />
+            <mxPoint x="1065" y="270" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.209677;exitPerimeter=0;entryX=0;entryY=0.435484;entryPerimeter=0;" edge="1" parent="1" source="8" target="14">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="730" y="122" as="sourcePoint" />
+            <mxPoint x="945" y="331" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="844" y="122" />
+              <mxPoint x="844" y="331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.284091;entryPerimeter=0;" edge="1" parent="1" source="6" target="16">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="140" y="340" as="sourcePoint" />
+            <mxPoint x="490" y="533" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="140" y="533" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="52" style="strokeColor=#405978;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.227273;exitPerimeter=0;entryX=1;entryY=0.284091;entryPerimeter=0;" edge="1" parent="1" source="12" target="16">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="1185" y="129" as="sourcePoint" />
+            <mxPoint x="730" y="533" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1202" y="129" />
+              <mxPoint x="1202" y="533" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58" value="Кратности: две черты — ровно 1 · круг и черта — 0..1 · круг и вилка — 0..* · строки PK в одной таблице образуют составной ключ" style="rounded=0;fillColor=none;strokeColor=none;strokeWidth=1.4;fontSize=15;html=0;" vertex="1" parent="1">
+          <mxGeometry x="0" y="632" width="1220" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
